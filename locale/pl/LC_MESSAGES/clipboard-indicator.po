@@ -4,15 +4,15 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # Jacob the Liar <jacob_the_liar@tlen.pl>, 2024
 # Adam lewicki <a.lewicki95@gmail.com>, 2025
-# Adam Lewicki <a.lewick95@gmail.com>, 2025.
+# Adam Lewicki <a.lewicki95@gmail.com>, 2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: unnamed project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 17:43+0200\n"
-"PO-Revision-Date: 2025-09-09 20:02+0200\n"
-"Last-Translator: Adam Lewicki <a.lewick95@gmail.com>\n"
+"POT-Creation-Date: 2026-12-10 08:42+0100\n"
+"PO-Revision-Date: 2026-12-10 08:50+0100\n"
+"Last-Translator: Adam Lewicki <a.lewicki95@gmail.com>\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 3.7\n"
+"X-Generator: Poedit 3.10\n"
 
 #: extension.js:149
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #: extension.js:249
 msgid "Type here to search..."
@@ -40,7 +40,7 @@ msgstr "Wyczyść historię"
 
 #: extension.js:363
 msgid "Reset Timer"
-msgstr ""
+msgstr "Zresetuj licznik"
 
 #: extension.js:384
 msgid "Settings"
@@ -52,25 +52,23 @@ msgstr "Schowek jest pusty"
 
 #: extension.js:715
 msgid "Preview Image"
-msgstr ""
+msgstr "Podgląd obrazu"
 
 #: extension.js:733 prefs.js:286
 msgid "Edit"
-msgstr ""
+msgstr "Edytuj"
 
 #: extension.js:771 prefs.js:276
 msgid "Paste"
-msgstr ""
+msgstr "Wklej"
 
 #: extension.js:851
-#, fuzzy
 msgid "Delete pinned item?"
-msgstr "Pamięć podręczna tylko dla przypiętych elementów"
+msgstr "Usunąć przypięty element?"
 
 #: extension.js:852
-#, fuzzy
 msgid "Are you sure you want to delete this pinned item?"
-msgstr "Czy jesteś pewien, że chcesz usunąć wszystkie elementy ze schowka?"
+msgstr "Czy na pewno usunąć ten przypięty element?"
 
 #: extension.js:853 extension.js:864
 msgid "This operation cannot be undone."
@@ -78,7 +76,7 @@ msgstr "Tej operacji nie będzie można cofnąć."
 
 #: extension.js:855 prefs.js:266
 msgid "Delete"
-msgstr ""
+msgstr "Usuń"
 
 #: extension.js:855 extension.js:866 extension.js:1086
 msgid "Cancel"
@@ -90,16 +88,15 @@ msgstr "Wyczyścić wszystko?"
 
 #: extension.js:863
 msgid "Are you sure you want to delete all clipboard items?"
-msgstr "Czy jesteś pewien, że chcesz usunąć wszystkie elementy ze schowka?"
+msgstr "Czy na pewno usunąć wszystkie elementy schowka?"
 
 #: extension.js:866
 msgid "Clear"
 msgstr "Wyczyść"
 
 #: extension.js:887
-#, fuzzy
 msgid "Clipboard history cleared automatically"
-msgstr "Wyczyszczono historię schowka"
+msgstr "Automatycznie wyczyszczono historię schowka"
 
 #: extension.js:888
 msgid "Clipboard history cleared"
@@ -111,15 +108,15 @@ msgstr "Skopiowano do schowka"
 
 #: extension.js:1833
 msgid "Enter tag…"
-msgstr ""
+msgstr "Wpisz tag…"
 
 #: extension.js:1842 extension.js:1939
 msgid "Discard"
-msgstr ""
+msgstr "Odrzuć"
 
 #: extension.js:1851 extension.js:1948
 msgid "Save"
-msgstr ""
+msgstr "Zapisz"
 
 #: prefs.js:103 prefs.js:350
 msgid "UI"
@@ -131,7 +128,7 @@ msgstr "Zachowanie"
 
 #: prefs.js:105 prefs.js:357
 msgid "Search"
-msgstr ""
+msgstr "Wyszukiwanie"
 
 #: prefs.js:106 prefs.js:353
 msgid "Limits"
@@ -155,34 +152,31 @@ msgstr "Skróty klawiszowe"
 
 #: prefs.js:111
 msgid "Import / Export"
-msgstr ""
+msgstr "Import / Eksport"
 
 #: prefs.js:129
 msgid "History Size"
 msgstr "Rozmiar historii"
 
 #: prefs.js:130
-#, fuzzy
 msgid "Maximum number of entries to keep in clipboard history"
-msgstr "Liczba elementów do zapisania w historii"
+msgstr "Maksymalna liczba wpisów przechowywanych w historii schowka"
 
 #: prefs.js:139
 msgid "Preview Size (characters)"
 msgstr "Rozmiar podglądu (znaki)"
 
 #: prefs.js:140
-#, fuzzy
 msgid "Number of characters shown per entry in the history menu"
-msgstr ""
-"Liczba znaków do wyświetlenia dla każdego elementu schowka w menu historii"
+msgstr "Liczba znaków wyświetlana dla każdego wpisu w menu historii"
 
 #: prefs.js:149
 msgid "Max cache file size (MB)"
-msgstr "Maksymalny rozmiar buforu (MB)"
+msgstr "Maksymalny rozmiar bufora (MB)"
 
 #: prefs.js:150
 msgid "Maximum disk space used for caching clipboard data"
-msgstr ""
+msgstr "Maksymalne miejsce na dysku używane do buforowania danych schowka"
 
 #: prefs.js:159
 msgid "Number of characters in top bar"
@@ -190,28 +184,29 @@ msgstr "Liczba znaków na panelu"
 
 #: prefs.js:160
 msgid "Length of the clipboard content preview shown in the panel"
-msgstr ""
+msgstr "Długość podglądu zawartości schowka wyświetlanego na panelu"
 
 #: prefs.js:169
 msgid "What to show in top bar"
-msgstr "Pokazywanie na panelu"
+msgstr "Co wyświetlać na panelu"
 
 #: prefs.js:174
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:52
 msgid "Remove down arrow in top bar"
 msgstr "Usuń strzałkę w dół na panelu"
 
 #: prefs.js:175
 msgid "Hide the dropdown arrow next to the clipboard indicator"
-msgstr ""
+msgstr "Ukrywa strzałkę rozwijania obok wskaźnika schowka"
 
 #: prefs.js:179
-#, fuzzy
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:57
 msgid "Blink icon on copy"
-msgstr "Pokaż powiadomienie po skopiowaniu"
+msgstr "Miganie ikony po skopiowaniu"
 
 #: prefs.js:180
 msgid "Briefly flash the indicator icon when something is copied"
-msgstr ""
+msgstr "Krótko podświetla ikonę wskaźnika po skopiowaniu elementu"
 
 #: prefs.js:184
 msgid "Cache only pinned items"
@@ -219,7 +214,7 @@ msgstr "Pamięć podręczna tylko dla przypiętych elementów"
 
 #: prefs.js:185
 msgid "Only save pinned (favorite) entries to disk"
-msgstr ""
+msgstr "Zapisuje na dysku tylko przypięte (ulubione) wpisy"
 
 #: prefs.js:189
 msgid "Show notification on copy"
@@ -227,51 +222,50 @@ msgstr "Pokaż powiadomienie po skopiowaniu"
 
 #: prefs.js:190
 msgid "Display a notification each time text is copied"
-msgstr ""
+msgstr "Wyświetla powiadomienie przy każdym skopiowaniu tekstu"
 
 #: prefs.js:194
 msgid "Show notification on cycle"
 msgstr "Pokaż powiadomienie po przełączeniu"
 
 #: prefs.js:195
-#, fuzzy
 msgid "Display a notification when cycling through entries with shortcuts"
-msgstr "Pokaż powiadomienie przy wykorzystaniu skrótu klawiszowego"
+msgstr "Wyświetla powiadomienie podczas przełączania wpisów za pomocą skrótów"
 
 #: prefs.js:199
-#, fuzzy
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:151
 msgid "Show notification on Clear History"
 msgstr "Pokaż powiadomienie po wyczyszczeniu historii"
 
 #: prefs.js:200
 msgid "Display a notification when clipboard history is cleared"
-msgstr ""
+msgstr "Wyświetla powiadomienie po wyczyszczeniu historii schowka"
 
 #: prefs.js:204
-#, fuzzy
 msgid "Prompt for confirmation on Clear History"
-msgstr "Pokaż powiadomienie po wyczyszczeniu historii"
+msgstr "Pytaj o potwierdzenie przy czyszczeniu historii"
 
 #: prefs.js:205
-#, fuzzy
 msgid "Ask before deleting all clipboard entries"
-msgstr "Czy jesteś pewien, że chcesz usunąć wszystkie elementy ze schowka?"
+msgstr "Pyta przed usunięciem wszystkich wpisów schowka"
 
 #: prefs.js:209
 msgid "Prompt before deleting pinned item"
-msgstr ""
+msgstr "Pytaj przed usunięciem przypiętego elementu"
 
 #: prefs.js:210
 msgid "Ask for confirmation before deleting a pinned item"
-msgstr ""
+msgstr "Pyta o potwierdzenie przed usunięciem przypiętego elementu"
 
 #: prefs.js:214
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:175
 msgid "Remove whitespace around text"
 msgstr "Usuń białe znaki przed/po tekście"
 
 #: prefs.js:215
 msgid "Strip leading and trailing whitespace from text entries on copy"
 msgstr ""
+"Usuwa początkowe i końcowe białe znaki z wpisów tekstowych podczas kopiowania"
 
 #: prefs.js:219
 msgid "Move item to the top after selection"
@@ -279,66 +273,59 @@ msgstr "Przenieś na początek po wybraniu"
 
 #: prefs.js:220
 msgid "When selecting an entry, bring it to the top of the history"
-msgstr ""
+msgstr "Po wybraniu wpisu przenosi go na początek historii"
 
 #: prefs.js:224
 msgid "Keep selected entry after Clear History"
-msgstr "Zachowaj wybraną pozycję po wyczyszczeniu historii"
+msgstr "Zachowaj wybrany wpis po wyczyszczeniu historii"
 
 #: prefs.js:225
-#, fuzzy
 msgid ""
-"The currently active clipboard entry will not be removed when clearing "
-"history"
+"The currently active clipboard entry will not be removed when clearing history"
 msgstr ""
-"Zachowanie aktualnie wybranego wpisu w schowku po wyczyszczeniu historii"
+"Aktualnie aktywny wpis schowka nie zostanie usunięty podczas czyszczenia "
+"historii"
 
 #: prefs.js:229
 msgid "Place the pinned section on the bottom"
-msgstr "Umieść sekcje z przypiętymi pozycjami na dole"
+msgstr "Umieść sekcję z przypiętymi elementami na dole"
 
 #: prefs.js:230
-#, fuzzy
 msgid "Move the pinned section to the bottom of the menu. Requires re-login"
-msgstr "Umieść sekcje z przypiętymi pozycjami na dole"
+msgstr ""
+"Przenosi sekcję przypiętych elementów na dół menu. Wymaga ponownego zalogowania"
 
 #: prefs.js:234
 msgid "Show Search Bar"
-msgstr ""
+msgstr "Wyświetlaj pasek wyszukiwania"
 
 #: prefs.js:235
 msgid "Display a search field at the top of the clipboard menu"
-msgstr ""
+msgstr "Wyświetla pole wyszukiwania u góry menu schowka"
 
 #: prefs.js:238
-#, fuzzy
 msgid "Show Private Mode"
-msgstr "Tryb prywatny"
+msgstr "Wyświetlaj tryb prywatny"
 
 #: prefs.js:239
-#, fuzzy
 msgid "Display the private mode toggle in the clipboard menu"
-msgstr "Skrót do wyświetlania schowka"
+msgstr "Wyświetla przełącznik trybu prywatnego w menu schowka"
 
 #: prefs.js:242
-#, fuzzy
 msgid "Show Settings Button"
-msgstr "Pokaż przyciski wklejania"
+msgstr "Wyświetlaj przycisk ustawień"
 
 #: prefs.js:243
-#, fuzzy
 msgid "Display a shortcut to these settings in the clipboard menu"
-msgstr "Skrót do przechodzenia do następnego wpisu w schowku"
+msgstr "Wyświetla skrót do tych ustawień w menu schowka"
 
 #: prefs.js:246
-#, fuzzy
 msgid "Show Clear History Button"
-msgstr "Pokaż przyciski wklejania"
+msgstr "Wyświetlaj przycisk czyszczenia historii"
 
 #: prefs.js:247
-#, fuzzy
 msgid "Display the clear history button in the clipboard menu"
-msgstr "Skrót do przechodzenia do następnego wpisu w schowku"
+msgstr "Wyświetla przycisk czyszczenia historii w menu schowka"
 
 #: prefs.js:251
 msgid "Clear clipboard history on system reboot"
@@ -346,69 +333,74 @@ msgstr "Wyczyść historię przy uruchamianiu systemu"
 
 #: prefs.js:252
 msgid "Delete all cached clipboard entries when the system starts"
-msgstr ""
+msgstr "Usuwa wszystkie buforowane wpisy schowka podczas uruchamiania systemu"
 
 #: prefs.js:256
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:91
 msgid "Paste on select"
 msgstr "Wklej po wybraniu"
 
 #: prefs.js:257
 msgid "Automatically paste the entry into the active window when selected"
-msgstr ""
+msgstr "Automatycznie wkleja wybrany wpis do aktywnego okna"
 
 #: prefs.js:261
 msgid "Open menu at cursor"
-msgstr ""
+msgstr "Otwieraj menu w miejscu kursora"
 
 #: prefs.js:262
 msgid "When using the keyboard shortcut, open the menu at the cursor position"
-msgstr ""
+msgstr "Po użyciu skrótu klawiszowego otwiera menu w pozycji kursora"
 
 #: prefs.js:267
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:290
 msgid "Show the delete button on each item"
-msgstr ""
+msgstr "Wyświetla przycisk usuwania przy każdym elemencie"
 
 #: prefs.js:271
 msgid "Tag"
-msgstr ""
+msgstr "Tag"
 
 #: prefs.js:272
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:294
 msgid "Show the tag button on each item"
-msgstr ""
+msgstr "Wyświetla przycisk tagu przy każdym elemencie"
 
 #: prefs.js:277
-#, fuzzy
 msgid "Show the paste button on each item"
-msgstr "Pokaż przyciski wklejania"
+msgstr "Wyświetla przycisk wklejania przy każdym elemencie"
 
 #: prefs.js:281
 msgid "Pin"
-msgstr ""
+msgstr "Przypnij"
 
 #: prefs.js:282
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:298
 msgid "Show the pin/favorite button on each item"
-msgstr ""
+msgstr "Wyświetla przycisk przypinania/ulubionych przy każdym elemencie"
 
 #: prefs.js:287
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:302
 msgid "Show the edit button on each text item"
-msgstr ""
+msgstr "Wyświetla przycisk edycji przy każdym elemencie tekstowym"
 
 #: prefs.js:291
 msgid "Preview"
-msgstr ""
+msgstr "Podgląd"
 
 #: prefs.js:292
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:306
 msgid "Show the preview button on each image item"
-msgstr ""
+msgstr "Wyświetla przycisk podglądu przy każdym elemencie z obrazem"
 
 #: prefs.js:296
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:237
 msgid "Cache images"
 msgstr "Bufor obrazów"
 
 #: prefs.js:297
-#, fuzzy
 msgid "Save copied images to clipboard history"
-msgstr "Skopiowano do schowka"
+msgstr "Zapisuje skopiowane obrazy w historii schowka"
 
 #: prefs.js:302
 msgid "Excluded Apps"
@@ -417,118 +409,103 @@ msgstr "Wykluczone aplikacje"
 #: prefs.js:303
 msgid "Content copied will not be saved while these apps are in focus"
 msgstr ""
-"Kopiowana treść nie zostanie zapisana, gdy te aplikacje są na pierwszym "
-"planie"
+"Kopiowana treść nie zostanie zapisana, gdy te aplikacje są na pierwszym planie"
 
 #: prefs.js:314
 msgid "Case-sensitive"
-msgstr ""
+msgstr "Uwzględnianie wielkości liter"
 
 #: prefs.js:315
 msgid "Match uppercase and lowercase letters exactly when searching"
-msgstr ""
+msgstr "Podczas wyszukiwania dokładnie dopasowuje wielkie i małe litery"
 
 #: prefs.js:319
 msgid "Regular expressions"
-msgstr ""
+msgstr "Wyrażenia regularne"
 
 #: prefs.js:320
 msgid "Allow regular expressions to filter clipboard entries"
-msgstr ""
+msgstr "Zezwala na używanie wyrażeń regularnych do filtrowania wpisów schowka"
 
 #: prefs.js:333
-#, fuzzy
 msgid "Clear clipboard history on interval"
-msgstr "Wyczyść historię przy uruchamianiu systemu"
+msgstr "Czyść historię schowka co określony czas"
 
 #: prefs.js:334
-#, fuzzy
 msgid "Automatically clear clipboard history at a recurring interval"
-msgstr "Wyczyść historię przy uruchamianiu systemu"
+msgstr "Automatycznie czyści historię schowka w regularnych odstępach czasu"
 
 #: prefs.js:338
 msgid "History clear interval (in minutes)"
-msgstr ""
+msgstr "Odstęp czyszczenia historii (w minutach)"
 
 #: prefs.js:358
 msgid "Item Actions"
-msgstr ""
+msgstr "Działania na elementach"
 
 #: prefs.js:359
 msgid "Import / Export History"
-msgstr ""
+msgstr "Import / Eksport historii"
 
 #: prefs.js:362
-#, fuzzy
 msgid "Export history"
-msgstr "Wyczyść historię"
+msgstr "Eksportuj historię"
 
 #: prefs.js:368 prefs.js:494
-#, fuzzy
 msgid "Export clipboard history"
-msgstr "Wyczyszczono historię schowka"
+msgstr "Eksportuj historię schowka"
 
 #: prefs.js:369
-#, fuzzy
 msgid "Save the registry and cached files as an archive"
-msgstr ""
-"Wyłącz plik pamięci podręcznej rejestru dla ulubionych i używaj tylko pamięci"
+msgstr "Zapisuje rejestr i buforowane pliki jako archiwum"
 
 #: prefs.js:375
-#, fuzzy
 msgid "Import history"
-msgstr "Wyczyść historię"
+msgstr "Importuj historię"
 
 #: prefs.js:381 prefs.js:494
-#, fuzzy
 msgid "Import clipboard history"
-msgstr "Wyczyszczono historię schowka"
+msgstr "Importuj historię schowka"
 
 #: prefs.js:382
 msgid "Restore an archive created by this extension"
-msgstr ""
+msgstr "Przywraca archiwum utworzone przez to rozszerzenie"
 
 #: prefs.js:482
-#, fuzzy
 msgid "Clipboard history import/export failed"
-msgstr "Wyczyszczono historię schowka"
+msgstr "Importowanie lub eksportowanie historii schowka nie powiodło się"
 
 #: prefs.js:484
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: prefs.js:491
-#, fuzzy
 msgid "Clipboard history archives"
-msgstr "Wyczyszczono historię schowka"
+msgstr "Archiwa historii schowka"
 
 #: prefs.js:495
 msgid "Export"
-msgstr ""
+msgstr "Eksportuj"
 
 #: prefs.js:495
 msgid "Import"
-msgstr ""
+msgstr "Importuj"
 
 #: prefs.js:540
-#, fuzzy
 msgid "Clipboard history is empty"
-msgstr "Schowek jest pusty"
+msgstr "Historia schowka jest pusta"
 
 #: prefs.js:549
-#, fuzzy
 msgid "Clipboard history exported"
-msgstr "Wyczyszczono historię schowka"
+msgstr "Wyeksportowano historię schowka"
 
 #: prefs.js:576
-#, fuzzy
 msgid "The selected file is not a clipboard history archive"
-msgstr "Skopiowano do schowka"
+msgstr "Wybrany plik nie jest archiwum historii schowka"
 
 #: prefs.js:592
-#, fuzzy
 msgid "Clipboard history imported"
-msgstr "Wyczyszczono historię schowka"
+msgstr "Zaimportowano historię schowka"
 
 #: prefs.js:597
 msgid "Icon"
@@ -547,16 +524,18 @@ msgid "Neither"
 msgstr "Żaden"
 
 #: prefs.js:611
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:223
 msgid "Toggle the menu"
-msgstr "Pokaż zawartość schowka"
+msgstr "Przełącz menu schowka"
 
 #: prefs.js:613
 msgid "Previous entry"
-msgstr "Poprzednia pozycja"
+msgstr "Poprzedni wpis"
 
 #: prefs.js:614
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:216
 msgid "Next entry"
-msgstr "Następna pozycja"
+msgstr "Następny wpis"
 
 #: prefs.js:619
 msgid "Enable shortcuts"
@@ -575,156 +554,316 @@ msgid "Window class name, e.g. \"KeePassXC\""
 msgstr "Nazwa klasy okna, np. \"KeePassXC\""
 
 #: prefs.js:752
-#, fuzzy
 msgid "Choose from installed applications"
-msgstr "Lista wykluczonych aplikacji"
+msgstr "Wybierz z zainstalowanych aplikacji"
 
 #: prefs.js:769
 msgid "Search applications..."
+msgstr "Szukaj aplikacji..."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:7
+msgid "Directory of an extracted history archive for the extension to import"
 msgstr ""
+"Katalog rozpakowanego archiwum historii do zaimportowania przez rozszerzenie"
 
-#~ msgid "Text will be here"
-#~ msgstr "Treść będzie tutaj"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:8
+msgid ""
+"Set by the preferences window. The extension clears it once the import is done."
+msgstr ""
+"Ustawiane przez okno preferencji. Rozszerzenie czyści tę wartość po "
+"zakończeniu importowania."
 
-#~ msgid "Adds a paste button to each entry that lets you paste it directly"
-#~ msgstr ""
-#~ "Dodaje przycisk wklejania przy każdym wpisie, który pozwala wkleić go "
-#~ "bezpośrednio"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:15
+msgid "Add button to paste an entry"
+msgstr "Dodaj przycisk wklejania wpisu"
 
-#~ msgid "Requires restarting the extension"
-#~ msgstr "Wymaga ponownego uruchomienia rozszerzenia"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:16
+msgid ""
+"If true, adds another button to each menu entry that lets you immediately "
+"paste it"
+msgstr ""
+"Jeśli włączone, dodaje do każdego wpisu menu kolejny przycisk umożliwiający "
+"natychmiastowe wklejenie"
 
-#~ msgid "Add button to paste an entry"
-#~ msgstr "Dodaj przycisk, aby wkleić wpis"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:23
+msgid "Display the pinned section on the bottom"
+msgstr "Wyświetlaj przypiętą sekcję na dole"
 
-#~ msgid ""
-#~ "If true, adds another button to each menu entry that lets you immediately "
-#~ "paste it"
-#~ msgstr ""
-#~ "Jeśli włączone, dodaje przycisk do każdego wpisu menu, który pozwala na "
-#~ "natychmiastowe wklejenie"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:24
+msgid "If true, places the \"pinned\" section on the bottom"
+msgstr "Jeśli włączone, umieszcza sekcję „przypięte” na dole"
 
-#~ msgid "Display the pinned section on the bottom"
-#~ msgstr "Wyświetlaj przypiętą sekcję na dole"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:31
+msgid "Enable the deletion of clipboard items from your history"
+msgstr "Włącz usuwanie elementów schowka z historii"
 
-#~ msgid "If true, places the \"pinned\" section on the bottom"
-#~ msgstr "Jeśli włączone, umieszcza sekcję „przypięte” na dole"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:32
+msgid ""
+"If true, displays 'delete' buttons on each item, and a 'Clear History' option"
+msgstr ""
+"Jeśli włączone, wyświetla przyciski „Usuń” przy każdym elemencie oraz opcję "
+"„Wyczyść historię”"
 
-#~ msgid "Enable the deletion of clipboard items from your history"
-#~ msgstr "Włącz usuwanie elementów schowka z historii"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:39
+msgid "The number of items to save in history"
+msgstr "Liczba elementów do zapisania w historii"
 
-#~ msgid ""
-#~ "If true, displays 'delete' buttons on each item, and a 'Clear History' "
-#~ "option"
-#~ msgstr ""
-#~ "Jeśli włączone, wyświetla przyciski „Usuń” przy każdym elemencie oraz "
-#~ "opcję „Wyczyść historię”"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:46
+msgid "What to display in top bar"
+msgstr "Co wyświetlać na panelu"
 
-#~ msgid "What to display in top bar"
-#~ msgstr "Wyświetlanie na panelu"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:58
+msgid "If true, the topbar icon will blink when content is copied to clipboard."
+msgstr ""
+"Jeśli włączone, ikona na panelu będzie migać po skopiowaniu zawartości do "
+"schowka."
 
-#~ msgid "Clear clipboard history on every system reboot."
-#~ msgstr "Wyczyść historię schowka przy każdym ponownym uruchomieniu systemu."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:65
+msgid "Show the search bar"
+msgstr "Wyświetlaj pasek wyszukiwania"
 
-#~ msgid "Amount of visible characters for clipboard items"
-#~ msgstr "Liczba widocznych znaków dla elementów schowka"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:70
+msgid "Show the private mode toggle"
+msgstr "Wyświetlaj przełącznik trybu prywatnego"
 
-#~ msgid "Amount of visible characters in topbar"
-#~ msgstr "Liczba widocznych znaków na panelu"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:75
+msgid "Show the settings button"
+msgstr "Wyświetlaj przycisk ustawień"
 
-#~ msgid ""
-#~ "The number of characters to display for current clipboard item in the "
-#~ "topbar"
-#~ msgstr ""
-#~ "Liczba znaków do wyświetlenia dla bieżącego elementu schowka na górnym "
-#~ "pasku"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:80
+msgid "Show the clear history button"
+msgstr "Wyświetlaj przycisk czyszczenia historii"
 
-#~ msgid "The allowed size for the registry cache file in MB"
-#~ msgstr "Dozwolony rozmiar pliku pamięci podręcznej rejestru w MB"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:81
+msgid "If true, the clear history button will be displayed."
+msgstr "Jeśli włączone, wyświetlany będzie przycisk czyszczenia historii."
 
-#~ msgid ""
-#~ "If the cache overflows this limit, the file will be overriden. High limit "
-#~ "might cause slowness of shell startup."
-#~ msgstr ""
-#~ "Jeśli pamięć podręczna przekroczy ten limit, plik zostanie nadpisany. "
-#~ "Wysoki limit może spowodować spowolnienie uruchamiania powłoki GNOME."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:86
+msgid "Clear clipboard history on every system reboot."
+msgstr "Wyczyść historię schowka przy każdym ponownym uruchomieniu systemu."
 
-#~ msgid ""
-#~ "Contents which are not favorites are not stored and retrieved from a "
-#~ "cache (registry.txt) file. This can avoid writing passwords to a "
-#~ "plaintext file, but at the cost of persistant history. Your clipboard "
-#~ "history, except favorite items, is lost after a gnome-shell session ends "
-#~ "or the extension is reloaded."
-#~ msgstr ""
-#~ "Zawartość, która nie jest oznaczona jako ulubiona, nie jest przechowywana "
-#~ "i pobierana z pliku pamięci podręcznej (registry.txt). Może to zapobiec "
-#~ "zapisywaniu haseł do pliku w postaci zwykłego tekstu, ale kosztem trwałej "
-#~ "historii. Historia schowka, z wyjątkiem ulubionych elementów, jest "
-#~ "tracona po zakończeniu sesji powłoki GNOME lub ponownym załadowaniu "
-#~ "rozszerzenia."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:96
+msgid "Amount of visible characters for clipboard items"
+msgstr "Liczba widocznych znaków dla elementów schowka"
 
-#~ msgid "Show notification on copy to clipboard"
-#~ msgstr "Pokaż powiadomienie po skopiowaniu do schowka"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:97
+msgid ""
+"The number of characters to display for every clipboard item in the history "
+"menu"
+msgstr "Liczba znaków wyświetlana dla każdego elementu schowka w menu historii"
 
-#~ msgid ""
-#~ "If true, a notification is shown when content is copied to clipboard."
-#~ msgstr ""
-#~ "Jeśli włączone, wyświetlane jest powiadomienie, gdy zawartość zostanie "
-#~ "skopiowana do schowka."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:106
+msgid "Amount of visible characters in topbar"
+msgstr "Liczba widocznych znaków na panelu"
 
-#~ msgid ""
-#~ "If true, a notification is shown when cycling through the clipboard "
-#~ "entries using hotkeys."
-#~ msgstr ""
-#~ "Jeśli włączone, powiadomienie jest pokazane po wykorzystaniu skrótów "
-#~ "klawiszowych wpisów schowka."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:107
+msgid ""
+"The number of characters to display for current clipboard item in the topbar"
+msgstr "Liczba znaków wyświetlana dla bieżącego elementu schowka na panelu"
 
-#~ msgid "Show confirmation dialog on Clear History"
-#~ msgstr ""
-#~ "Pokaż okno dialogowe z potwierdzeniem po kliknięciu Wyczyść historię"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:115
+msgid "The allowed size for the registry cache file in MB"
+msgstr "Dozwolony rozmiar pliku pamięci podręcznej rejestru w MB"
 
-#~ msgid ""
-#~ "If true, a confirmation dialog is shown when attempting to Clear History."
-#~ msgstr ""
-#~ "Jeśli włączone, wyświetlane jest okno dialogowe z potwierdzeniem podczas "
-#~ "próby wyczyszczenia historii."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:116
+msgid ""
+"If the cache overflows this limit, it is backed up and only pinned entries are "
+"kept. High limit might cause slowness of shell startup."
+msgstr ""
+"Jeśli pamięć podręczna przekroczy ten limit, tworzona jest jej kopia zapasowa "
+"i zachowywane są tylko przypięte wpisy. Wysoki limit może spowodować "
+"spowolnienie uruchamiania powłoki."
 
-#~ msgid "If true, white spaces around text will be removed."
-#~ msgstr "Jeśli włączone, białe znaki wokół tekstu zostaną usunięte."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:125
+msgid "Disable the registry cache file for favorites and use memory only"
+msgstr ""
+"Wyłącz plik pamięci podręcznej rejestru dla ulubionych i używaj tylko pamięci"
 
-#~ msgid "Move items to the top of the list when selected."
-#~ msgstr "Przenieś wybrane elementy na początek listy."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:126
+msgid ""
+"Contents which are not favorites are not stored and retrieved from a cache "
+"(registry.txt) file. This can avoid writing passwords to a plaintext file, but "
+"at the cost of persistant history. Your clipboard history, except favorite "
+"items, is lost after a gnome-shell session ends or the extension is reloaded."
+msgstr ""
+"Zawartość, która nie jest oznaczona jako ulubiona, nie jest przechowywana i "
+"pobierana z pliku pamięci podręcznej (registry.txt). Może to zapobiec "
+"zapisywaniu haseł do pliku w postaci zwykłego tekstu, ale kosztem trwałej "
+"historii. Historia schowka, z wyjątkiem ulubionych elementów, jest tracona po "
+"zakończeniu sesji powłoki GNOME lub ponownym załadowaniu rozszerzenia."
 
-#~ msgid "If true, move items to the top of the list when it is selected."
-#~ msgstr "Jeśli włączone, przenosi wybrane elementy na początek listy."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:135
+msgid "Show notification on copy to clipboard"
+msgstr "Pokaż powiadomienie po skopiowaniu do schowka"
 
-#~ msgid "Keep selected item on clear"
-#~ msgstr "Zachowaj wybrany element przy czyszczeniu"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:136
+msgid "If true, a notification is shown when content is copied to clipboard."
+msgstr ""
+"Jeśli włączone, wyświetlane jest powiadomienie po skopiowaniu zawartości do "
+"schowka."
 
-#~ msgid "Enable the keyboard shortcuts"
-#~ msgstr "Włącz skróty klawiszowe"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:143
+msgid "Show notification when cycling through the entries with hotkeys"
+msgstr ""
+"Pokaż powiadomienie przy przełączaniu wpisów za pomocą skrótów klawiszowych"
 
-#~ msgid ""
-#~ "If true, user can delete and cycle through the history with keyboard "
-#~ "shortcuts"
-#~ msgstr ""
-#~ "Jeśli włączone, użytkownik może usuwać i przeglądać historię za pomocą "
-#~ "skrótów klawiaturowych"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:144
+msgid ""
+"If true, a notification is shown when cycling through the clipboard entries "
+"using hotkeys."
+msgstr ""
+"Jeśli włączone, powiadomienie jest wyświetlane podczas przełączania wpisów "
+"schowka za pomocą skrótów klawiszowych."
 
-#~ msgid "Key to clear the history"
-#~ msgstr "Klawisz do czyszczenia historii"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:152
+msgid "If true, a notification is shown when the history is cleared."
+msgstr ""
+"Jeśli włączone, wyświetlane jest powiadomienie po wyczyszczeniu historii."
 
-#~ msgid "Key to cycle to the previous entry in the clipboard"
-#~ msgstr "Skrót do przechodzenia do poprzedniego wpisu w schowku"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:159
+msgid "Show confirmation dialog on Clear History"
+msgstr "Pokaż okno dialogowe z potwierdzeniem po kliknięciu Wyczyść historię"
 
-#~ msgid "Toggle \"Private Mode\""
-#~ msgstr "Przełącz \"Tryb prywatny\""
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:160
+msgid "If true, a confirmation dialog is shown when attempting to Clear History."
+msgstr ""
+"Jeśli włączone, wyświetlane jest okno dialogowe z potwierdzeniem podczas próby "
+"wyczyszczenia historii."
 
-#~ msgid "Key to toggle the private mode"
-#~ msgstr "Skrót do włączania trybu prywatnego"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:167
+msgid "Show confirmation dialog on deleting pinned item"
+msgstr "Pokaż okno dialogowe z potwierdzeniem przy usuwaniu przypiętego elementu"
 
-#~ msgid "Allow caching images to disk"
-#~ msgstr "Zezwalaj na buforowanie obrazów na dysku"
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:168
+msgid ""
+"If true, a confirmation dialog is shown when attempting to delete a pinned "
+"item."
+msgstr ""
+"Jeśli włączone, wyświetlane jest okno dialogowe z potwierdzeniem podczas próby "
+"usunięcia przypiętego elementu."
 
-#~ msgid "A list of applications that are excluded from clipboard history."
-#~ msgstr "Lista aplikacji, które są wykluczone z historii schowka."
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:176
+msgid "If true, white spaces around text will be removed."
+msgstr "Jeśli włączone, białe znaki wokół tekstu zostaną usunięte."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:182
+msgid "Move items to the top of the list when selected."
+msgstr "Przenieś wybrane elementy na początek listy."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:183
+msgid "If true, move items to the top of the list when it is selected."
+msgstr "Jeśli włączone, przenosi wybrane elementy na początek listy."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:189
+msgid "Keep selected item on clear"
+msgstr "Zachowaj wybrany element przy czyszczeniu"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:190
+msgid ""
+"Whether to keep the currently selected entry in the clipboard after clearing "
+"the history"
+msgstr ""
+"Określa, czy zachować aktualnie wybrany wpis w schowku po wyczyszczeniu "
+"historii"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:197
+msgid "Enable the keyboard shortcuts"
+msgstr "Włącz skróty klawiszowe"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:198
+msgid ""
+"If true, user can delete and cycle through the history with keyboard shortcuts"
+msgstr ""
+"Jeśli włączone, użytkownik może usuwać i przeglądać historię za pomocą skrótów "
+"klawiaturowych"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:204
+msgid "Key to clear the history"
+msgstr "Klawisz do czyszczenia historii"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:210
+msgid "Key to cycle to the previous entry in the clipboard"
+msgstr "Skrót do przechodzenia do poprzedniego wpisu w schowku"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:217
+msgid "Key to cycle to the next entry in the clipboard"
+msgstr "Skrót do przechodzenia do następnego wpisu w schowku"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:224
+msgid "Key to toggle the clipboard menu"
+msgstr "Skrót do przełączania menu schowka"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:230
+msgid "Toggle \"Private Mode\""
+msgstr "Przełącz „Tryb prywatny”"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:231
+msgid "Key to toggle the private mode"
+msgstr "Skrót do włączania trybu prywatnego"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:238
+msgid "Allow caching images to disk"
+msgstr "Zezwala na buforowanie obrazów na dysku"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:244
+msgid "List of excluded applications"
+msgstr "Lista wykluczonych aplikacji"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:245
+msgid "A list of applications that are excluded from clipboard history."
+msgstr "Lista aplikacji, które są wykluczone z historii schowka."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:251
+msgid "Enable clearing history on interval"
+msgstr "Włącz czyszczenie historii co określony czas"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:252
+msgid "If true, clipboard history will be cleared at regular intervals."
+msgstr ""
+"Jeśli włączone, historia schowka będzie czyszczona w regularnych odstępach "
+"czasu."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:258
+msgid "Interval for clearing history in minutes"
+msgstr "Odstęp czyszczenia historii w minutach"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:259
+msgid "The interval in minutes at which the clipboard history will be cleared."
+msgstr ""
+"Odstęp w minutach, po upływie którego historia schowka zostanie wyczyszczona."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:266
+msgid "Next scheduled history clear time"
+msgstr "Czas następnego zaplanowanego czyszczenia historii"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:267
+msgid "The timestamp for the next scheduled history clear."
+msgstr "Znacznik czasu następnego zaplanowanego czyszczenia historii."
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:273
+msgid "Case sensitive search"
+msgstr "Wyszukiwanie z uwzględnieniem wielkości liter"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:274
+msgid "Make search case sensitive"
+msgstr "Uwzględnia wielkość liter podczas wyszukiwania"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:278
+msgid "Regex-based search"
+msgstr "Wyszukiwanie za pomocą wyrażeń regularnych"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:279
+msgid "Allow regex in search"
+msgstr "Zezwala na wyrażenia regularne w wyszukiwaniu"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:283
+msgid "Open menu at cursor position"
+msgstr "Otwieraj menu w pozycji kursora"
+
+#: schemas/org.gnome.shell.extensions.clipboard-indicator.gschema.xml:284
+msgid ""
+"If true, the menu will open at the cursor position when using the keyboard "
+"shortcut."
+msgstr ""
+"Jeśli włączone, menu otworzy się w pozycji kursora po użyciu skrótu "
+"klawiszowego."
