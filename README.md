@@ -26,6 +26,10 @@ This extension is also packaged by the community for many popular Linux distros
 * **Import/export history** — Back up and restore clipboard history, including cached images
 * **Highly configurable** — Many more settings to control UI & behavior
 
+To set a shortcut with multiple modifiers, open **Shortcuts** in the extension
+preferences, click the shortcut, then hold the modifiers and press the final
+key (for example, hold Ctrl and Shift, then press V).
+
 ### In-Menu Keyboard Controls
 
 - Use arrows to navigate

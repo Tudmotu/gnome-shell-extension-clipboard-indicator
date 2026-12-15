@@ -677,7 +677,10 @@ class Settings {
             button.add_controller(eventController);
 
             let debounceTimeoutId = null;
-            const connectId = eventController.connect('key-pressed', (_ec, keyval, keycode, mask) => {
+            const connectId = eventController.connect('key-pressed', (controller, keyval, keycode, mask) => {
+                if (controller.get_current_event().is_modifier())
+                    return Gdk.EVENT_STOP;
+
                 if (debounceTimeoutId) clearTimeout(debounceTimeoutId);
 
                 mask = mask & Gtk.accelerator_get_default_mod_mask();
