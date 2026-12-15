@@ -670,6 +670,7 @@ class Settings {
         const button = new Gtk.Button({
             has_frame: false
         });
+        let shortcutController = null;
 
         const setLabelFromSettings = () => {
             const originalValue = this.schema.get_strv(pref)[0];
@@ -701,6 +702,8 @@ class Settings {
 
         button.connect('clicked', () => {
             if (button.isEditing) {
+                button.remove_controller(shortcutController);
+                shortcutController = null;
                 revertEditing();
                 return;
             }
@@ -708,9 +711,16 @@ class Settings {
             startEditing();
 
             const eventController = new Gtk.EventControllerKey();
+            eventController.set_propagation_phase(Gtk.PropagationPhase.CAPTURE);
             button.add_controller(eventController);
+            shortcutController = eventController;
 
-            const connectId = eventController.connect('key-pressed', (_controller, keyval, keycode, mask) => {
+            const finishEditing = () => {
+                button.remove_controller(eventController);
+                shortcutController = null;
+            };
+
+            const recordShortcut = (_controller, keyval, keycode, mask) => {
                 if (MODIFIER_KEYVALS.has(keyval))
                     return Gdk.EVENT_STOP;
 
@@ -720,12 +730,13 @@ class Settings {
                     switch (keyval) {
                         case Gdk.KEY_Escape:
                             revertEditing();
+                            finishEditing();
                             return Gdk.EVENT_STOP;
                         case Gdk.KEY_BackSpace:
                             this.schema.set_strv(pref, []);
                             setLabelFromSettings();
                             stopEditing();
-                            eventController.disconnect(connectId);
+                            finishEditing();
                             return Gdk.EVENT_STOP;
                     }
                 }
@@ -737,14 +748,15 @@ class Settings {
                     mask
                 );
 
-                eventController.disconnect(connectId);
                 this.schema.set_strv(pref, [selectedShortcut]);
                 stopEditing();
+                finishEditing();
 
                 return Gdk.EVENT_STOP;
-            });
+            };
 
-            button.show();
+            eventController.connect('key-pressed', recordShortcut);
+            eventController.connect('key-released', recordShortcut);
         });
 
         return button;
