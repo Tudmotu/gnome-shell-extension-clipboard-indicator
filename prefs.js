@@ -6,6 +6,40 @@ import GLib from 'gi://GLib';
 import { ExtensionPreferences, gettext as _ } from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 import { PrefsFields } from './constants.js';
 
+const MODIFIER_KEYVALS = new Set([
+    Gdk.KEY_Shift_L,
+    Gdk.KEY_Shift_R,
+    Gdk.KEY_Control_L,
+    Gdk.KEY_Control_R,
+    Gdk.KEY_Alt_L,
+    Gdk.KEY_Alt_R,
+    Gdk.KEY_Super_L,
+    Gdk.KEY_Super_R,
+    Gdk.KEY_Hyper_L,
+    Gdk.KEY_Hyper_R,
+    Gdk.KEY_Meta_L,
+    Gdk.KEY_Meta_R,
+    Gdk.KEY_Caps_Lock,
+    Gdk.KEY_Num_Lock,
+    Gdk.KEY_Scroll_Lock,
+    Gdk.KEY_Mode_switch,
+    Gdk.KEY_ISO_Level3_Shift,
+    Gdk.KEY_ISO_Level3_Latch,
+    Gdk.KEY_ISO_Level3_Lock,
+    Gdk.KEY_ISO_Level5_Shift,
+    Gdk.KEY_ISO_Level5_Latch,
+    Gdk.KEY_ISO_Level5_Lock,
+    Gdk.KEY_ISO_Group_Shift,
+    Gdk.KEY_ISO_Group_Latch,
+    Gdk.KEY_ISO_Group_Lock,
+    Gdk.KEY_ISO_Next_Group,
+    Gdk.KEY_ISO_Next_Group_Lock,
+    Gdk.KEY_ISO_Prev_Group,
+    Gdk.KEY_ISO_Prev_Group_Lock,
+    Gdk.KEY_ISO_First_Group,
+    Gdk.KEY_ISO_Last_Group,
+]);
+
 // Copied from https://gjs.guide/guides/gio/file-operations.html#recursively-operating-on-files
 Gio._promisify(Gio.File.prototype, 'query_info_async');
 Gio._promisify(Gio.File.prototype, 'enumerate_children_async');
@@ -676,12 +710,9 @@ class Settings {
             const eventController = new Gtk.EventControllerKey();
             button.add_controller(eventController);
 
-            let debounceTimeoutId = null;
-            const connectId = eventController.connect('key-pressed', (controller, keyval, keycode, mask) => {
-                if (controller.get_current_event().is_modifier())
+            const connectId = eventController.connect('key-pressed', (_controller, keyval, keycode, mask) => {
+                if (MODIFIER_KEYVALS.has(keyval))
                     return Gdk.EVENT_STOP;
-
-                if (debounceTimeoutId) clearTimeout(debounceTimeoutId);
 
                 mask = mask & Gtk.accelerator_get_default_mod_mask();
 
@@ -706,11 +737,9 @@ class Settings {
                     mask
                 );
 
-                debounceTimeoutId = setTimeout(() => {
-                    eventController.disconnect(connectId);
-                    this.schema.set_strv(pref, [selectedShortcut]);
-                    stopEditing();
-                }, 400);
+                eventController.disconnect(connectId);
+                this.schema.set_strv(pref, [selectedShortcut]);
+                stopEditing();
 
                 return Gdk.EVENT_STOP;
             });
