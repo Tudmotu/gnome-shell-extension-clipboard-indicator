@@ -107,6 +107,28 @@ const ClipboardIndicator = GObject.registerClass({
         this._cursorActor.destroy();
         this._cursorActor = null;
 
+        // Menu controls can be detached when hidden. Their signal handlers then
+        // keep the indicator and its entire clipboard history alive.
+        for (const actor of [
+            this._entryItem, this.favoritesSeparator,
+            this.historySeparator, this.clearMenuItem,
+            this.settingsMenuItem, this.emptyStateSection,
+        ]) {
+            if (actor && !actor.get_parent())
+                actor.destroy();
+        }
+
+        // The panel outlives this menu. PopupMenuSections are JS objects,
+        // so SignalTracker does not automatically untrack them on destroy.
+        for (const target of [Main.panel, this.scrollViewMenuSection,
+            this.scrollViewFavoritesMenuSection]) {
+            if (target)
+                this.menu.disconnectObject(target);
+        }
+
+        this.scrollViewMenuSection?.disconnectObject(this.menu);
+        this.scrollViewFavoritesMenuSection?.disconnectObject(this.menu);
+
         super.destroy();
     }
 
