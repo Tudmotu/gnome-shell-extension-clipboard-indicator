@@ -411,8 +411,13 @@ const ClipboardIndicator = GObject.registerClass({
         clipHistory.forEach(entry => this._addEntry(entry));
 
         if (lastIdx >= 0) {
-            this._selectMenuItem(clipItemsArr[lastIdx]);
+            // Only mark the newest entry as selected. Writing it to the clipboard here
+            // would overwrite what the user copied since: GNOME disables and re-enables
+            // the extension on every screen lock/unlock, and this path runs on each enable.
+            this._selectMenuItem(clipItemsArr[lastIdx], false);
         }
+        // Sync the selection mark with what the clipboard actually holds now.
+        this._refreshIndicator();
 
         this.#showElements();
     }
