@@ -117,8 +117,13 @@ const ClipboardIndicator = GObject.registerClass({
         Main.uiGroup.add_child(this._cursorActor);
 
         this.menu.connect('open-state-changed', (menu, isOpen) => {
-            if (!isOpen)
+            if (!isOpen) {
                 this.menu.sourceActor = this;
+                this.menu._arrowAlignment = 0.0;
+                this.menu._boxPointer.updateArrowSide(St.Side.TOP);
+                this.historyScrollView?.set_style(null);
+                this.favoritesScrollView?.set_style(null);
+            }
         });
 
         this.extension = extension;
@@ -1695,6 +1700,45 @@ const ClipboardIndicator = GObject.registerClass({
             const [x, y] = global.get_pointer();
             this._cursorActor.set_position(x, y);
             this.menu.sourceActor = this._cursorActor;
+
+            let monitorIndex = Main.layoutManager.monitors.findIndex(
+                m => x >= m.x && x < m.x + m.width && y >= m.y && y < m.y + m.height
+            );
+            if (monitorIndex < 0)
+                monitorIndex = Main.layoutManager.primaryIndex;
+            const workarea = Main.layoutManager.getWorkAreaForMonitor(monitorIndex);
+
+            const spaceAbove = y - workarea.y;
+            const spaceBelow = (workarea.y + workarea.height) - y;
+            const spaceLeft = x - workarea.x;
+            const spaceRight = (workarea.x + workarea.width) - x;
+
+            const arrowSide = spaceBelow >= spaceAbove ? St.Side.TOP : St.Side.BOTTOM;
+            const availHeight = Math.min(workarea.height, Math.max(spaceAbove, spaceBelow));
+
+            this.menu._arrowAlignment = spaceRight >= spaceLeft ? 0.0 : 1.0;
+            this.menu._boxPointer.updateArrowSide(arrowSide);
+
+            const scaleFactor = St.ThemeContext.get_for_stage(global.stage).scale_factor || 1;
+            const maxListTotal = Math.max(120, Math.floor((availHeight - 24 * scaleFactor) / scaleFactor) - 140);
+
+            const hasFavs = this.favoritesSection && this.favoritesSection._getMenuItems().length > 0;
+            const hasHist = this.historySection && this.historySection._getMenuItems().length > 0;
+
+            if (hasFavs && hasHist) {
+                const [, favNatH] = this.favoritesScrollView.get_preferred_height(-1);
+                const favCap = Math.min(450, Math.floor(maxListTotal * 0.45));
+                const favUsed = Math.min(favCap, Math.ceil(favNatH / scaleFactor));
+                const histCap = Math.min(450, Math.max(100, maxListTotal - favUsed));
+                this.favoritesScrollView.set_style(`max-height: ${favCap}px;`);
+                this.historyScrollView.set_style(`max-height: ${histCap}px;`);
+            } else if (hasFavs) {
+                this.favoritesScrollView.set_style(`max-height: ${Math.min(450, maxListTotal)}px;`);
+                this.historyScrollView?.set_style(null);
+            } else if (hasHist) {
+                this.historyScrollView.set_style(`max-height: ${Math.min(450, maxListTotal)}px;`);
+                this.favoritesScrollView?.set_style(null);
+            }
         }
         this.menu.toggle();
     }
